@@ -28,6 +28,7 @@ import { PaymentsPageComponent } from "@features/payments/pages/payments-page/pa
 import { NotificationPageComponent } from "@features/notifications/pages/notification-page/notification-page.component";
 import { WhatsappBulkPageComponent } from "@features/notifications/pages/whatsapp-bulk-page/whatsapp-bulk-page.component";
 import { whatsappBulkDraftGuard } from "@features/notifications/guards/whatsapp-bulk-draft.guard";
+import { FeedbackPageComponent } from "@features/feedback/pages/feedback-page/feedback-page.component";
 
 export const routes: Routes = [
   {
@@ -119,6 +120,10 @@ export const routes: Routes = [
         path: "notificaciones/envio-masivo",
         component: WhatsappBulkPageComponent,
         canDeactivate: [whatsappBulkDraftGuard], // 📝 Confirma antes de perder el borrador
+      },
+      {
+        path: "feedback",
+        component: FeedbackPageComponent,
       },
       {
         path: "rewards",
