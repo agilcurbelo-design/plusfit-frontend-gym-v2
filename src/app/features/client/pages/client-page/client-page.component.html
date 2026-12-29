@@ -86,7 +86,7 @@
           [showDisabled]="true"
           [showDelete]="true"
           (addPayment)="addPayment($event)"
-          [showAddPayment]="true"
+          [showAddPayment]="canViewFinances()"
           class="w-full"
         >
           <mat-paginator
